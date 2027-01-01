@@ -1,0 +1,8 @@
+# Netlify reads this file by itself. There is nothing to build: it just publishes this folder.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
